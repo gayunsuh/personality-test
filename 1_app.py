@@ -1,7 +1,7 @@
 # app.py
 import streamlit as st
-import pandas as pd
-import matplotlib.pyplot as plt
+# import pandas as pd
+# import matplotlib.pyplot as plt
 import datetime 
 import utils
 import os 
@@ -138,6 +138,7 @@ if st.button("제출"):
         utils.plot_bfi_radar(score, filename=f"plot/bfi_{participant_id}", id=participant_id)
         st.image(f"plot/bfi_{participant_id}.png", caption="Big Five 성격 차트")
         st.markdown("[(클릭하세요!) Big Five 성격 특성 이론](https://youtu.be/DlGjRsbRmtI?si=Yq4i1ebiYZW0TTNQ&t=146)", unsafe_allow_html=True)
+
 
 
                 
